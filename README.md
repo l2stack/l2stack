@@ -1,27 +1,33 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0ea5e9,100:6366f1&text=L%C3%AA%20Ho%C3%A0ng%20Anh&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=l2stack%20%C2%B7%20Owner%20of%20OneMC.VN&descAlignY=60&descSize=18" alt="Lê Hoàng Anh – l2stack" width="100%"/>
-
-<br/>
-
-<a href="https://www.onemc.vn"><img src="https://img.shields.io/badge/Website-onemc.vn-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-<a href="mailto:l2stack.mc@outlook.com.vn"><img src="https://img.shields.io/badge/Email-l2stack.mc%40outlook.com.vn-6366f1?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Discord-l2stack-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-<img src="https://img.shields.io/badge/Minecraft-l2stack-62B47A?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:5fb46a,50:3f8f4e,100:8a5a3a&text=l2stack&fontColor=ffffff&fontSize=60&fontAlignY=40&desc=L%C3%AA%20Ho%C3%A0ng%20Anh%20%C2%B7%20Owner%20of%20OneMC.VN&descAlignY=65&descSize=18" alt="l2stack – Lê Hoàng Anh" width="100%"/>
 
 </div>
 
-<br/>
+<table>
+<tr>
+<td width="300" align="center">
+  <img src="https://raw.githubusercontent.com/l2stack/l2stack/main/assets/avatar-full.png" alt="Skin l2stack dựng 3D" width="280"/>
+</td>
+<td valign="middle">
 
-## 👋 Xin chào
+### ⛏️ Spawn
 
 Mình là Hoàng Anh, `l2stack` trong game lẫn trên Discord. Mình làm chủ và tự vận hành **[OneMC.VN](https://www.onemc.vn)**, một mạng server Minecraft của người Việt chạy trên Folia.
 
 Phần lớn thời gian mình ngồi viết code cho chính server này. Cái gì chưa vừa ý thì mình tự làm lại, nên repo công khai không nhiều, đa số nằm ở private.
 
-*Hi, I'm Hoàng Anh, owner of [OneMC.VN](https://www.onemc.vn), a Vietnamese Minecraft network on Folia. Most of my code is for that server and lives in private repos.*
+<sub>*Hi, I'm Hoàng Anh, owner of [OneMC.VN](https://www.onemc.vn), a Vietnamese Minecraft network on Folia. Most of my code is for that server and lives in private repos.*</sub>
 
-## 🧭 Mình đang làm gì
+<a href="https://www.onemc.vn"><img src="https://img.shields.io/badge/Server-onemc.vn-5fb46a?style=for-the-badge&logo=minecraft&logoColor=white" alt="Website"/></a>
+<img src="https://img.shields.io/badge/Minecraft-l2stack-8a5a3a?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft"/>
+<img src="https://img.shields.io/badge/Discord-l2stack-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+
+</td>
+</tr>
+</table>
+
+## 🧰 Crafting
 
 | | |
 |---|---|
@@ -30,7 +36,7 @@ Phần lớn thời gian mình ngồi viết code cho chính server này. Cái g
 | 🛡️ **Hạ tầng** | Container panel, chống DDoS, xác thực, giám sát, triển khai tự động |
 | 🎨 **Resource pack** | Pack của server, công khai tại [OneMC.VN-Packs](https://github.com/l2stack/OneMC.VN-Packs) |
 
-## 🛠️ Công nghệ hay dùng
+## 🎒 Hotbar
 
 <div align="center">
 
@@ -46,7 +52,7 @@ Phần lớn thời gian mình ngồi viết code cho chính server này. Cái g
 
 </div>
 
-## 📫 Liên hệ
+## 💬 Chat
 
 Nhắn Discord `l2stack` là nhanh nhất, việc nghiêm túc thì gửi mail.
 
@@ -55,10 +61,4 @@ Nhắn Discord `l2stack` là nhanh nhất, việc nghiêm túc thì gửi mail.
 - 💬 Discord: `l2stack`
 - ⛏️ Minecraft: `l2stack`
 
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:6366f1,100:0ea5e9&section=footer" alt="" width="100%"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:8a5a3a,50:3f8f4e,100:5fb46a&section=footer" alt="" width="100%"/>
