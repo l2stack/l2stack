@@ -4,13 +4,6 @@
 
 </div>
 
-<table>
-<tr>
-<td width="400" align="center">
-  <img src="https://raw.githubusercontent.com/l2stack/l2stack/main/assets/l2stack-claude.png" alt="l2stack và Claude trên đảo nổi, dựng 3D bằng Blockbench" width="380"/>
-</td>
-<td valign="middle">
-
 ### ⛏️ Spawn
 
 Mình là Hoàng Anh, `l2stack` trong game lẫn trên Discord. Mình làm chủ và tự vận hành **[OneMC.VN](https://www.onemc.vn)**, một mạng server Minecraft của người Việt chạy trên Folia.
@@ -22,10 +15,6 @@ Phần lớn thời gian mình ngồi viết code cho chính server này. Cái g
 <a href="https://www.onemc.vn"><img src="https://img.shields.io/badge/Server-onemc.vn-5fb46a?style=for-the-badge&logo=minecraft&logoColor=white" alt="Website"/></a>
 <img src="https://img.shields.io/badge/Minecraft-l2stack-8a5a3a?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft"/>
 <img src="https://img.shields.io/badge/Discord-l2stack-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-
-</td>
-</tr>
-</table>
 
 ## 🧰 Crafting
 
