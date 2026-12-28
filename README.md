@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td width="300" align="center">
-  <img src="https://raw.githubusercontent.com/l2stack/l2stack/main/assets/avatar-full.png" alt="Skin l2stack dựng 3D" width="280"/>
+  <img src="https://raw.githubusercontent.com/l2stack/l2stack/main/assets/l2stack-commandblock.gif" alt="Skin l2stack dựng 3D" width="280"/>
 </td>
 <td valign="middle">
 
