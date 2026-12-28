@@ -59,8 +59,6 @@ Nhắn Discord `l2stack` là nhanh nhất, việc nghiêm túc thì gửi mail.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=l2stack&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" height="160"/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:6366f1,100:0ea5e9&section=footer" alt="" width="100%"/>
 
 </div>
