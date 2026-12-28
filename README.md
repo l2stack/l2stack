@@ -2,11 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0ea5e9,100:6366f1&text=L%C3%AA%20Ho%C3%A0ng%20Anh&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=l2stack%20%C2%B7%20Owner%20of%20OneMC.VN&descAlignY=60&descSize=18" alt="Lê Hoàng Anh – l2stack" width="100%"/>
 
-<a href="https://github.com/l2stack">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Ch%E1%BB%A7+m%E1%BA%A1ng+server+Minecraft+OneMC.VN;T%E1%BB%B1+vi%E1%BA%BFt+core+plugin+ch%E1%BA%A1y+tr%C3%AAn+Folia;Java+%C2%B7+Minecraft+%C2%B7+H%E1%BA%A1+t%E1%BA%A7ng+server" alt="Typing SVG"/>
-</a>
-
-<br/><br/>
+<br/>
 
 <a href="https://www.onemc.vn"><img src="https://img.shields.io/badge/Website-onemc.vn-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
 <a href="mailto:l2stack.mc@outlook.com.vn"><img src="https://img.shields.io/badge/Email-l2stack.mc%40outlook.com.vn-6366f1?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
