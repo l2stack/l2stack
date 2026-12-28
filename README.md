@@ -6,8 +6,8 @@
 
 <table>
 <tr>
-<td width="300" align="center">
-  <img src="https://raw.githubusercontent.com/l2stack/l2stack/main/assets/l2stack-commandblock.gif" alt="Skin l2stack dựng 3D" width="280"/>
+<td width="400" align="center">
+  <img src="https://raw.githubusercontent.com/l2stack/l2stack/main/assets/l2stack-claude.png" alt="l2stack và Claude trên đảo nổi, dựng 3D bằng Blockbench" width="380"/>
 </td>
 <td valign="middle">
 
