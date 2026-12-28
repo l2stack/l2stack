@@ -1,66 +1,45 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0ea5e9,100:6366f1&text=L%C3%AA%20Ho%C3%A0ng%20Anh&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=l2stack%20%C2%B7%20Owner%20of%20OneMC.VN%20Minecraft%20Network&descAlignY=60&descSize=18" alt="Lê Hoàng Anh – l2stack" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0ea5e9,100:6366f1&text=L%C3%AA%20Ho%C3%A0ng%20Anh&fontColor=ffffff&fontSize=48&fontAlignY=40&desc=l2stack%20%C2%B7%20OneMC.VN&descAlignY=62&descSize=18" alt="Lê Hoàng Anh (l2stack)" width="100%"/>
 
-<a href="https://github.com/l2stack">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Owner+of+the+OneMC.VN+Minecraft+network;Building+Folia+cores%2C+proxies+and+tooling;Java+%C2%B7+Minecraft+%C2%B7+Server+infrastructure" alt="Typing SVG"/>
-</a>
-
-<br/>
-
-<a href="https://www.onemc.vn"><img src="https://img.shields.io/badge/Website-onemc.vn-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-<a href="mailto:l2stack.mc@outlook.com.vn"><img src="https://img.shields.io/badge/Email-l2stack.mc%40outlook.com.vn-6366f1?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
+<a href="https://www.onemc.vn"><img src="https://img.shields.io/badge/onemc.vn-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="mailto:l2stack.mc@outlook.com.vn"><img src="https://img.shields.io/badge/Email-6366f1?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Discord-l2stack-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
 <img src="https://img.shields.io/badge/Minecraft-l2stack-62B47A?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft"/>
 
 </div>
 
-<br/>
+## Xin chào
 
-## 👋 Xin chào / Hello
+Mình là Hoàng Anh, tên trong game và trên Discord đều là `l2stack`. Mình làm chủ và tự vận hành **[OneMC.VN](https://www.onemc.vn)**, một mạng server Minecraft của người Việt chạy trên Folia.
 
-Mình là **Lê Hoàng Anh** (`l2stack`), chủ sở hữu và vận hành mạng máy chủ Minecraft **[OneMC.VN](https://www.onemc.vn)**, một server Việt Nam xây dựng trên nền Folia với hạ tầng tự phát triển.
+Phần lớn thời gian mình ngồi viết code cho chính server này: plugin lõi chia module, proxy, trang quản lý và đủ thứ để mọi thứ chạy ổn khi đông người. Cái gì chưa vừa ý thì mình tự làm lại, nên repo công khai không nhiều, phần lớn nằm ở private.
 
-I'm **Lê Hoàng Anh** (`l2stack`), owner and operator of **[OneMC.VN](https://www.onemc.vn)**, a Vietnamese Minecraft network built on Folia with in-house infrastructure.
+Hello, I'm Hoàng Anh, owner and sole operator of [OneMC.VN](https://www.onemc.vn), a Vietnamese Minecraft network on Folia. Most of what I write is for that server and lives in private repos. The public one is the resource pack.
 
-## 🧭 Mình làm gì
+## Đang làm
 
-| | |
-|---|---|
-| 🎮 **OneMC.VN** | Mạng máy chủ Minecraft: eco SMP, practice, proxy, hệ thống kinh tế và sự kiện |
-| ⚙️ **Core plugin** | Hệ thống module chạy trên Folia và Velocity, phát triển riêng cho network |
-| 🛡️ **Hạ tầng** | Container panel, chống DDoS, xác thực, giám sát và triển khai tự động |
-| 🎨 **Resource pack** | Pack chính thức của server, công khai tại [OneMC.VN-Packs](https://github.com/l2stack/OneMC.VN-Packs) |
+- Core plugin chạy module trên Folia và Velocity
+- Hệ thống kinh tế, sự kiện và chống gian lận cho server
+- Hạ tầng container, triển khai tự động và giám sát
 
-## 🛠️ Công nghệ
+## Công khai
 
-<div align="center">
+- [OneMC.VN-Packs](https://github.com/l2stack/OneMC.VN-Packs): resource pack của server
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Folia-2E7D32?style=for-the-badge&logo=minecraft&logoColor=white" alt="Folia"/>
-<img src="https://img.shields.io/badge/Velocity-0EA5E9?style=for-the-badge&logo=minecraft&logoColor=white" alt="Velocity"/>
-<img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" alt="ClickHouse"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+## Công nghệ hay dùng
 
-</div>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Folia-2E7D32?style=flat-square&logo=minecraft&logoColor=white" alt="Folia"/>
+<img src="https://img.shields.io/badge/Velocity-0EA5E9?style=flat-square&logo=minecraft&logoColor=white" alt="Velocity"/>
+<img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 
-## 📫 Liên hệ / Contact
+## Liên hệ
 
-- 🌐 Website: [onemc.vn](https://www.onemc.vn)
-- ✉️ Email: [l2stack.mc@outlook.com.vn](mailto:l2stack.mc@outlook.com.vn)
-- 💬 Discord: `l2stack`
-- ⛏️ Minecraft: `l2stack`
+Nhắn Discord `l2stack` là nhanh nhất. Việc nghiêm túc thì gửi mail: [l2stack.mc@outlook.com.vn](mailto:l2stack.mc@outlook.com.vn).
 
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=l2stack&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" height="160"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:6366f1,100:0ea5e9&section=footer" alt="" width="100%"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=80&color=0:6366f1,100:0ea5e9&section=footer" alt="" width="100%"/>
